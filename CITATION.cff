@@ -7,7 +7,7 @@ authors:
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0007-2162-3564"
 version: "2.0.0"
-date-released: "2026-08-10"
+date-released: "2026-08-19"
 license: MIT
 type: software
 doi: "10.5281/zenodo.21803457"
@@ -24,3 +24,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.21803457"
     description: "Concept DOI for this archive (always resolves to the latest release)."
+  - type: doi
+    value: "10.5281/zenodo.22010318"
+    description: "DOI for version 2.0.0."
