@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using the metadata below, and please also cite the associated article."
+title: "Behind-the-Meter Solar at Hyperscale Data-Center Campuses: A Resource-Graded Carbon-Price Threshold Across Eleven U.S. Markets (code and data)"
+authors:
+  - family-names: Dutta
+    given-names: Sweta
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0007-2162-3564"
+version: "2.0.0"
+date-released: "2026-08-10"
+license: MIT
+type: software
+doi: "10.5281/zenodo.21803457"
+repository-code: "https://github.com/dutta-sweta/btm-solar-threshold"
+keywords:
+  - behind-the-meter power
+  - data centers
+  - levelized cost
+  - energy storage
+  - capacity-expansion optimization
+  - carbon pricing
+  - grid interconnection
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21803457"
+    description: "Concept DOI for this archive (always resolves to the latest release)."
